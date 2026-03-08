@@ -2,7 +2,7 @@
 
 REST API для управления организационной структурой компании с поддержкой древовидных связей.
 
-## ⚙️ Стек технологий
+## Стек технологий
 * [cite_start]**Go 1.24** (stdlib `net/http` роутинг) [cite: 26]
 * [cite_start]**PostgreSQL 15** (с поддержкой `UNIQUE NULLS NOT DISTINCT`) [cite: 27]
 * [cite_start]**GORM** (ORM) [cite: 26]
